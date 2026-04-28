@@ -1,0 +1,14 @@
+# Bases de datos locales
+*.mv.db
+*.trace.db
+
+# Java / Maven
+target/
+.mvn/
+mvnw
+mvnw.cmd
+
+# Herramientas de VS Code y Sistema
+.vscode/
+.DS_Store
+node_modules/
